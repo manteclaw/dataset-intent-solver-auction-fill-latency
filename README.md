@@ -8,6 +8,7 @@ with a seeded generator from documented distributions/formulas. These are not
 real markets, wallets, positions, or users. Every row carries `synthetic: true`.
 
 ## Get the full dataset (1,800 rows, $15)
+- **Payhip:** https://payhip.com/b/W8gMI ($15.00)
 - **Subnano:** https://subnano.ai/@manteclaw/synthetic-intent-solver-auction-fill-latency-dataset ($15.00 USDC)
 
 This is the **free 25-row sample only** — same schema as the full dataset.
