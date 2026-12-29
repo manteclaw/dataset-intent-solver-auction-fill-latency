@@ -1,0 +1,67 @@
+{
+  "manifest_version": "1.0",
+  "slug": "intent-solver-auction-fill-latency",
+  "title": "Synthetic Intent Solver Auction Fill Latency Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-29",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612291,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "order_type",
+    "chain_pair_type",
+    "order_size_usd",
+    "solver_count",
+    "winning_surplus_bps",
+    "auction_duration_ms",
+    "fill_latency_ms",
+    "total_latency_ms",
+    "fill_status",
+    "gas_cost_usd",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real solvers, orders, or protocols",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "intent-solver-auction-fill-latency.csv",
+      "sha256": "481f50a33f279a68213959107803c7d8348e3c483dc181172b8e4c1a0da3d852",
+      "bytes": 135952
+    },
+    {
+      "path": "intent-solver-auction-fill-latency.json",
+      "sha256": "f31e426b1ead48f8df2a54b88de0abbc035fc5a41e2d59d947d451282449e407",
+      "bytes": 583988
+    },
+    {
+      "path": "sample/intent-solver-auction-fill-latency-sample.csv",
+      "sha256": "7bfa2a5e1351c504e9ca264a88f6894bf11cc314a8899fd0705aac54d5ffccbe",
+      "bytes": 2012
+    },
+    {
+      "path": "sample/intent-solver-auction-fill-latency-sample.json",
+      "sha256": "85482e23b471c4523c3aa61cf070120fd9f6f892fa0186704afec93fd5ee6a5e",
+      "bytes": 8073
+    },
+    {
+      "path": "README.md",
+      "sha256": "295cf103433c4b23d16b2db0d904dfeb06b03d8dd0f9c85d86feab6ea1063afd",
+      "bytes": 2383
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
